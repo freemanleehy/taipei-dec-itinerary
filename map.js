@@ -89,9 +89,9 @@ const routeDays = [
     ],
     [
       5,
-      "遠東Garden City",
-      25.0422,
-      121.561
+      "She’ll Oyster｜敘",
+      25.0435,
+      121.5465
     ],
     [
       6,
